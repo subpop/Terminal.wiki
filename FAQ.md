@@ -1,5 +1,3 @@
-# FAQ
-
 ## Why did you name it Terminal? Isn't that confusing?
 
 Yes, and no. I deliberately chose the name "Terminal" because I feel like too many terminal emulators are unrecognizably named. Spotlight (my frequent method for opening apps) doesn't pull up most terminal emulators when I type "term". I realize I could retrain my brain to type "ghos" or "teco" or "alac" instead, but those snippets don't evoke "terminal emulator" to me. I know the app bundle name (`Terminal.app`) conflicts with Apple's `Terminal.app`, but as it turns out, Apple moved their system applications out of `/Applications` and into `/System/Applications`, so the directory name `Terminal.app` is free in most users' `/Applications` folder! The bundle identifier (`app.subpop.Terminal`) does not conflict with Apple's (`com.apple.Terminal`).
